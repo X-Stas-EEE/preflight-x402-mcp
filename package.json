@@ -1,0 +1,42 @@
+{
+  "name": "preflight-x402-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for Preflight: pre-payment checks for AI agents, paid per call with x402 from your own wallet, within limits you set.",
+  "mcpName": "com.bruev/preflight",
+  "type": "module",
+  "bin": {
+    "preflight-x402-mcp": "bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/proxy.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "x402",
+    "preflight",
+    "ai-agents",
+    "usdc",
+    "base"
+  ],
+  "homepage": "https://preflight.bruev.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/X-Stas-EEE/preflight-x402-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/X-Stas-EEE/preflight-x402-mcp/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@x402/core": "2.30.0",
+    "@x402/evm": "2.30.0",
+    "viem": "2.58.13"
+  }
+}
