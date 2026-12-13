@@ -1,5 +1,7 @@
 # preflight-x402-mcp
 
+[![mcptry](https://mcptry.com/badge/com.bruev/preflight)](https://mcptry.com/servers/com.bruev/preflight)
+
 A local MCP server that gives your AI agent the [Preflight](https://preflight.bruev.com) checks and pays for each call with [x402](https://x402.org) from your own wallet, within limits you set.
 
 | Tool | What it does | Price (USDC) |
