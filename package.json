@@ -1,6 +1,6 @@
 {
   "name": "preflight-x402-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local MCP server for Preflight: pre-payment checks for AI agents, paid per call with x402 from your own wallet, within limits you set.",
   "mcpName": "com.bruev/preflight",
   "type": "module",
@@ -37,6 +37,6 @@
   "dependencies": {
     "@x402/core": "2.30.0",
     "@x402/evm": "2.30.0",
-    "viem": "2.58.13"
+    "viem": "2.58.19"
   }
 }

@@ -4,7 +4,7 @@
 import { x402Client } from "@x402/core/client";
 import { ExactEvmScheme } from "@x402/evm/exact/client";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 /** What this package agrees to sign. Amounts are atomic USDC (6 decimals). */
 export const TERMS = Object.freeze({

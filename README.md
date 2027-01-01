@@ -12,7 +12,8 @@ A local MCP server that gives your AI agent the [Preflight](https://preflight.br
 | `validate_json` | Validates JSON against a JSON Schema | $0.003 |
 | `check_http` | Status, redirects, timing, security headers | $0.002 |
 | `check_tls` | Certificate expiry, chain, protocol, name match | $0.002 |
-| `check_domain` | DNS, registration age, mail records, throwaway mail | $0.002 |
+| `check_domain` | One verdict on a domain: DNS, registration age, mail records, throwaway mail | $0.002 |
+| `domain_info` | WHOIS and DNS facts as plain data: registrar, dates, age, DNS records, certificate | $0.005 |
 
 ## Setup
 
@@ -29,7 +30,7 @@ Requires Node.js 20 or newer.
      "mcpServers": {
        "preflight": {
          "command": "npx",
-         "args": ["-y", "preflight-x402-mcp@0.1.0"],
+         "args": ["-y", "preflight-x402-mcp@0.1.1"],
          "env": {
            "PREFLIGHT_PRIVATE_KEY_FILE": "/path/to/preflight.key",
            "PREFLIGHT_MAX_SPEND_USD": "0.10"
