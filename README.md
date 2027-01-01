@@ -7,6 +7,7 @@ A local MCP server that gives your AI agent the [Preflight](https://preflight.br
 | Tool | What it does | Price (USDC) |
 |---|---|---|
 | `check_seller` | Before paying an unfamiliar x402 endpoint: proceed, caution, do_not_pay or not_x402 | $0.01 |
+| `check_package` | Before installing an npm or PyPI package: does it exist, reported malware, known vulnerabilities and fixed versions, age, look-alike name, install scripts. Never downloads the package | $0.003 |
 | `check_x402` | Inspects an HTTP 402 challenge, never pays it | $0.005 |
 | `check_openapi` | Validates an OpenAPI document and lists declared prices | $0.005 |
 | `validate_json` | Validates JSON against a JSON Schema | $0.003 |
@@ -14,6 +15,8 @@ A local MCP server that gives your AI agent the [Preflight](https://preflight.br
 | `check_tls` | Certificate expiry, chain, protocol, name match | $0.002 |
 | `check_domain` | One verdict on a domain: DNS, registration age, mail records, throwaway mail | $0.002 |
 | `domain_info` | WHOIS and DNS facts as plain data: registrar, dates, age, DNS records, certificate | $0.005 |
+
+The list comes from the service, so new checks appear without updating this package.
 
 ## Setup
 
@@ -30,7 +33,7 @@ Requires Node.js 20 or newer.
      "mcpServers": {
        "preflight": {
          "command": "npx",
-         "args": ["-y", "preflight-x402-mcp@0.1.1"],
+         "args": ["-y", "preflight-x402-mcp@0.1.2"],
          "env": {
            "PREFLIGHT_PRIVATE_KEY_FILE": "/path/to/preflight.key",
            "PREFLIGHT_MAX_SPEND_USD": "0.10"
@@ -61,7 +64,7 @@ If no answer arrives after a payment was sent, the server says so and does not r
 
 ## Privacy
 
-Tool arguments (URLs, host names, domains, JSON documents) are sent to preflight.bruev.com. Do not send secrets. See [privacy](https://preflight.bruev.com/privacy) and [terms](https://preflight.bruev.com/terms).
+Tool arguments (URLs, host names, domains, package names, JSON documents) are sent to preflight.bruev.com. Do not send secrets. See [privacy](https://preflight.bruev.com/privacy) and [terms](https://preflight.bruev.com/terms).
 
 ## License
 

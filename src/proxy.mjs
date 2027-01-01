@@ -4,7 +4,7 @@
 import { x402Client } from "@x402/core/client";
 import { ExactEvmScheme } from "@x402/evm/exact/client";
 
-export const VERSION = "0.1.1";
+export const VERSION = "0.1.2";
 
 /** What this package agrees to sign. Amounts are atomic USDC (6 decimals). */
 export const TERMS = Object.freeze({
@@ -113,7 +113,7 @@ export function makeProxy({ url, signer = null, maxSpend, terms = TERMS, fetchIm
           protocolVersion: PROTOCOLS.includes(params.protocolVersion) ? params.protocolVersion : PROTOCOLS[0],
           capabilities: { tools: {} },
           serverInfo: { name: "preflight-x402-mcp", title: "Preflight", version: VERSION },
-          instructions: `Passive pre-payment checks of URLs, hosts, x402 sellers, domains, API specs and JSON. Each call is paid in USDC on Base from the user's wallet, up to ${usd(maxSpend)} per session. Arguments are sent to the Preflight service.`,
+          instructions: `Passive pre-payment checks of URLs, hosts, x402 sellers, domains, npm and PyPI packages, API specs and JSON. Each call is paid in USDC on Base from the user's wallet, up to ${usd(maxSpend)} per session. Arguments are sent to the Preflight service.`,
         } });
       }
       if (msg.method === "ping") return reply({ result: {} });

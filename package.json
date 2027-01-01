@@ -1,7 +1,7 @@
 {
   "name": "preflight-x402-mcp",
-  "version": "0.1.1",
-  "description": "Local MCP server for Preflight: pre-payment checks for AI agents, paid per call with x402 from your own wallet, within limits you set.",
+  "version": "0.1.2",
+  "description": "Local MCP server for Preflight: checks for AI agents before they pay a seller or install a package, paid per call with x402 from your own wallet, within limits you set.",
   "mcpName": "com.bruev/preflight",
   "type": "module",
   "bin": {
@@ -21,6 +21,9 @@
     "mcp",
     "x402",
     "preflight",
+    "npm",
+    "pypi",
+    "package-security",
     "ai-agents",
     "usdc",
     "base"
